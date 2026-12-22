@@ -1,0 +1,17 @@
+basalt-bench: starting [REDACTED_PATH] (log: [REDACTED_TMP])
+basalt-bench: engine: warning: this CPU has no AVX-512: the expert kernels run on AVX-2 (multi-token for the i-quant gate/up rows)
+basalt-bench: loading 33.4 GiB
+basalt-bench: loading weights 33.4 / 33.4 GiB done (7 s)
+basalt-bench: engine ready in 21 s
+  run 1 conv    575.7 tok/s, 965 tokens
+  run 1 struct  1180.7 tok/s, 7230 tokens
+  run 1 prose   453.9 tok/s, 1200 tokens
+  run 1 pp16384 16676 tokens, 30320 t/s engine, 29247 t/s wall
+basalt-bench  build a4cfc94f79  power limit 300 W
+
+| test      |   t/s | accept % | draft len |
+| --------- | ----: | -------: | --------: |
+| pp16384   | 30320 |        - |         - |
+| tg conv   |   576 |     60.2 |      3.02 |
+| tg struct |  1181 |     93.3 |      6.92 |
+| tg prose  |   454 |     50.3 |      2.18 |

@@ -1,0 +1,29 @@
+{
+  "label": "Muse-Glimmer-1.5-30B-NVFP4",
+  "engine": "llama.cpp-cuda13.2-sm120",
+  "model": "muse_glimmer_30b_nvfp4",
+  "levels": [
+    {
+      "concurrency": 16,
+      "wall_s": 4.84,
+      "total_tokens": 2499,
+      "avg_ttft_s": 0.93,
+      "per_user_tps": 40.13,
+      "aggregate_tps": 515.84,
+      "vram_mib": 16828,
+      "power_w": 261.61,
+      "temp_c": 61
+    },
+    {
+      "concurrency": 32,
+      "wall_s": 6.78,
+      "total_tokens": 4986,
+      "avg_ttft_s": 0.74,
+      "per_user_tps": 26.0,
+      "aggregate_tps": 735.63,
+      "vram_mib": 16832,
+      "power_w": 205.51,
+      "temp_c": 61
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "label": "gpt-oss-120b-MXFP4",
+  "engine": "llama.cpp-cuda13.2-sm120",
+  "model": "gpt_oss_120b",
+  "levels": [
+    {
+      "concurrency": 1,
+      "wall_s": 1.18,
+      "total_tokens": 238,
+      "avg_ttft_s": 0.07,
+      "per_user_tps": 213.45,
+      "aggregate_tps": 201.22,
+      "vram_mib": 61428,
+      "power_w": 274.78,
+      "temp_c": 38
+    },
+    {
+      "concurrency": 2,
+      "wall_s": 1.65,
+      "total_tokens": 479,
+      "avg_ttft_s": 0.1,
+      "per_user_tps": 154.54,
+      "aggregate_tps": 289.56,
+      "vram_mib": 61428,
+      "power_w": 268.91,
+      "temp_c": 38
+    },
+    {
+      "concurrency": 4,
+      "wall_s": 2.6,
+      "total_tokens": 976,
+      "avg_ttft_s": 0.19,
+      "per_user_tps": 101.35,
+      "aggregate_tps": 375.04,
+      "vram_mib": 61428,
+      "power_w": 293.6,
+      "temp_c": 42
+    },
+    {
+      "concurrency": 8,
+      "wall_s": 4.06,
+      "total_tokens": 1957,
+      "avg_ttft_s": 0.27,
+      "per_user_tps": 64.84,
+      "aggregate_tps": 482.11,
+      "vram_mib": 61430,
+      "power_w": 291.35,
+      "temp_c": 44
+    }
+  ]
+}

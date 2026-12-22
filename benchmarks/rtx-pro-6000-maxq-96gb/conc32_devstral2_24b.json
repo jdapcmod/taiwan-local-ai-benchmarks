@@ -1,0 +1,29 @@
+{
+  "label": "Devstral-Small-2-24B-Q4_K_M",
+  "engine": "llama.cpp-cuda13.2-sm120",
+  "model": "devstral2_24b",
+  "levels": [
+    {
+      "concurrency": 16,
+      "wall_s": 6.02,
+      "total_tokens": 2382,
+      "avg_ttft_s": 1.51,
+      "per_user_tps": 34.37,
+      "aggregate_tps": 395.85,
+      "vram_mib": 19722,
+      "power_w": 261.19,
+      "temp_c": 52
+    },
+    {
+      "concurrency": 32,
+      "wall_s": 7.61,
+      "total_tokens": 4768,
+      "avg_ttft_s": 1.25,
+      "per_user_tps": 23.72,
+      "aggregate_tps": 626.16,
+      "vram_mib": 19724,
+      "power_w": 244.75,
+      "temp_c": 54
+    }
+  ]
+}

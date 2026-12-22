@@ -1,0 +1,29 @@
+{
+  "label": "Llama-4-Scout-109B-Q4_K_M",
+  "engine": "llama.cpp-cuda13.2-sm120",
+  "model": "llama4_scout_109b",
+  "levels": [
+    {
+      "concurrency": 16,
+      "wall_s": 6.18,
+      "total_tokens": 2546,
+      "avg_ttft_s": 0.68,
+      "per_user_tps": 29.07,
+      "aggregate_tps": 411.76,
+      "vram_mib": 69382,
+      "power_w": 270.55,
+      "temp_c": 57
+    },
+    {
+      "concurrency": 32,
+      "wall_s": 9.35,
+      "total_tokens": 5100,
+      "avg_ttft_s": 0.87,
+      "per_user_tps": 18.93,
+      "aggregate_tps": 545.57,
+      "vram_mib": 69382,
+      "power_w": 249.24,
+      "temp_c": 60
+    }
+  ]
+}

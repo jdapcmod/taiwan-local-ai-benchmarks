@@ -1,0 +1,29 @@
+{
+  "label": "EXAONE-4.5-33B-Q4_K_M",
+  "engine": "llama.cpp-cuda13.2-sm120",
+  "model": "exaone45_33b",
+  "levels": [
+    {
+      "concurrency": 16,
+      "wall_s": 4.79,
+      "total_tokens": 2513,
+      "avg_ttft_s": 0.61,
+      "per_user_tps": 37.75,
+      "aggregate_tps": 524.77,
+      "vram_mib": 28046,
+      "power_w": 291.67,
+      "temp_c": 67
+    },
+    {
+      "concurrency": 32,
+      "wall_s": 7.18,
+      "total_tokens": 5044,
+      "avg_ttft_s": 0.83,
+      "per_user_tps": 24.87,
+      "aggregate_tps": 702.32,
+      "vram_mib": 28048,
+      "power_w": 263.83,
+      "temp_c": 69
+    }
+  ]
+}

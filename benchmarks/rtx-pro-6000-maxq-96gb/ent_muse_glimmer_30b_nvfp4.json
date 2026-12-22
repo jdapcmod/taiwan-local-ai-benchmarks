@@ -1,0 +1,86 @@
+{
+  "label": "Muse-Glimmer-1.5-30B-NVFP4",
+  "model": "muse_glimmer_30b_nvfp4",
+  "timestamp": "2026-12-21 09:05:19",
+  "dim2_quality": {
+    "score": 5,
+    "max_score": 12,
+    "tw_pass": "0/3",
+    "strict_json": "2/2",
+    "agent_steps": "1/2",
+    "rag_faithfulness": "1/4",
+    "simplified_leak_count": 0,
+    "details": {
+      "tw_terms": {
+        "pass": false,
+        "simp": []
+      },
+      "tw_gov_memo": {
+        "pass": false,
+        "simp": []
+      },
+      "tw_legal_term": {
+        "pass": false,
+        "simp": []
+      },
+      "thinking_toggle": {
+        "off_think_chars": 585,
+        "on_think_chars": 2705,
+        "toggle_cleanly_off": false,
+        "math_ok": true
+      },
+      "strict_json": {
+        "pass": 2,
+        "total": 2
+      },
+      "multi_turn_agent": {
+        "step1_check_stock": true,
+        "step2_create_po_diff7": false
+      },
+      "rag_abstain_1": {
+        "pass": true
+      },
+      "rag_abstain_2": {
+        "pass": false
+      },
+      "rag_contradict_1": {
+        "pass": false
+      },
+      "rag_contradict_2": {
+        "pass": false
+      }
+    }
+  },
+  "dim3_needle": [
+    {
+      "target_k": 8,
+      "prompt_tokens": 8642,
+      "elapsed_s": 2.488,
+      "hit": false,
+      "vram_mib": 16140,
+      "reply_preview": ""
+    },
+    {
+      "target_k": 32,
+      "prompt_tokens": 34238,
+      "elapsed_s": 7.656,
+      "hit": false,
+      "vram_mib": 16140,
+      "reply_preview": ""
+    },
+    {
+      "target_k": 64,
+      "prompt_tokens": 68258,
+      "elapsed_s": 15.678,
+      "hit": false,
+      "vram_mib": 16140,
+      "reply_preview": ""
+    },
+    {
+      "target_k": 128,
+      "hit": false,
+      "error": "HTTP Error 400: Bad Request",
+      "vram_mib": 16140
+    }
+  ]
+}

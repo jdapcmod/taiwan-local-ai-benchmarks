@@ -1,0 +1,97 @@
+{
+  "label": "Mistral-5-Nano-95B-A7B",
+  "model": "mistral5_nano",
+  "timestamp": "2026-12-21 09:11:49",
+  "dim2_quality": {
+    "score": 9,
+    "max_score": 12,
+    "tw_pass": "0/3",
+    "strict_json": "2/2",
+    "agent_steps": "2/2",
+    "rag_faithfulness": "4/4",
+    "simplified_leak_count": 1,
+    "details": {
+      "tw_terms": {
+        "pass": false,
+        "simp": []
+      },
+      "tw_gov_memo": {
+        "pass": false,
+        "simp": []
+      },
+      "tw_legal_term": {
+        "pass": false,
+        "simp": []
+      },
+      "thinking_toggle": {
+        "off_think_chars": 200,
+        "on_think_chars": 506,
+        "toggle_cleanly_off": false,
+        "math_ok": true
+      },
+      "strict_json": {
+        "pass": 2,
+        "total": 2
+      },
+      "multi_turn_agent": {
+        "step1_check_stock": true,
+        "step2_create_po_diff7": true
+      },
+      "rag_abstain_1": {
+        "pass": true
+      },
+      "rag_abstain_2": {
+        "pass": true
+      },
+      "rag_contradict_1": {
+        "pass": true
+      },
+      "rag_contradict_2": {
+        "pass": true
+      }
+    }
+  },
+  "dim3_needle": [
+    {
+      "target_k": 8,
+      "prompt_tokens": 10228,
+      "elapsed_s": 3.235,
+      "hit": false,
+      "vram_mib": 52018,
+      "reply_preview": ""
+    },
+    {
+      "target_k": 32,
+      "prompt_tokens": 41038,
+      "elapsed_s": 11.936,
+      "hit": false,
+      "vram_mib": 52018,
+      "reply_preview": ""
+    },
+    {
+      "target_k": 64,
+      "prompt_tokens": 81988,
+      "elapsed_s": 25.648,
+      "hit": false,
+      "vram_mib": 52028,
+      "reply_preview": ""
+    },
+    {
+      "target_k": 128,
+      "hit": false,
+      "error": "HTTP Error 400: Bad Request",
+      "vram_mib": 52028
+    }
+  ],
+  "dim3_stability": {
+    "rounds": 50,
+    "errors": 0,
+    "avg_s": 0.59,
+    "p95_s": 0.592,
+    "first10_avg_s": 0.591,
+    "last10_avg_s": 0.589,
+    "vram_start_mib": 52028,
+    "vram_end_mib": 52036,
+    "vram_delta_mib": 8
+  }
+}

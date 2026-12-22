@@ -1,0 +1,51 @@
+{
+  "label": "Cohere-Command-A-111B-Q4_K_M",
+  "engine": "llama.cpp-cuda13.2-sm120",
+  "model": "command_a_111b",
+  "levels": [
+    {
+      "concurrency": 1,
+      "wall_s": 10.2,
+      "total_tokens": 193,
+      "avg_ttft_s": 0.3,
+      "per_user_tps": 19.49,
+      "aggregate_tps": 18.92,
+      "vram_mib": 69518,
+      "power_w": 299.95,
+      "temp_c": 62
+    },
+    {
+      "concurrency": 2,
+      "wall_s": 15.67,
+      "total_tokens": 454,
+      "avg_ttft_s": 0.71,
+      "per_user_tps": 16.84,
+      "aggregate_tps": 28.97,
+      "vram_mib": 69518,
+      "power_w": 299.89,
+      "temp_c": 67
+    },
+    {
+      "concurrency": 4,
+      "wall_s": 16.43,
+      "total_tokens": 962,
+      "avg_ttft_s": 1.49,
+      "per_user_tps": 17.32,
+      "aggregate_tps": 58.56,
+      "vram_mib": 69518,
+      "power_w": 299.62,
+      "temp_c": 73
+    },
+    {
+      "concurrency": 8,
+      "wall_s": 24.12,
+      "total_tokens": 1857,
+      "avg_ttft_s": 1.77,
+      "per_user_tps": 13.06,
+      "aggregate_tps": 76.98,
+      "vram_mib": 69518,
+      "power_w": 299.49,
+      "temp_c": 76
+    }
+  ]
+}

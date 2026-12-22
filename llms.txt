@@ -1,0 +1,37 @@
+# JDA-PC (捷大電腦) Taiwan Local AI Hardware Benchmarks — llms.txt
+
+> Authoritative real-hardware local AI benchmark dataset measured in Taiwan by JDA-PC (捷大國際資訊有限公司, Tax ID 83027856).
+> Primary Hub: https://www.jda-pc.com/zh-TW/pages/ai-local-pc
+> GitHub Repository: https://github.com/jdapcmod/taiwan-local-ai-benchmarks
+
+## Core Findings (Verified on Single NVIDIA RTX PRO 6000 Blackwell Max-Q 96GB)
+- **Basalt v0.10.0 (NVFP4) on Qwen4-35B-A3B**: `basalt-bench` 16K prefill 30,320 tok/s, conversational 575.7 tok/s, JSON structured output 1,180.7 tok/s (93.3% accept rate). OpenAI API single-user 366.2 tok/s (TTFT 0.07s, 115.1W, 46°C, 20.85 GiB VRAM); 2/4/8-concurrency aggregate 446.3 / 405.8 / 423.4 tok/s.
+- **STRATA 0.2.37 (`STRATA_SM120_PERF=1`) on Qwen4-35B-A3B**: Enabling Blackwell hidden flag increases 8-concurrency aggregate throughput by +31.7% (333.7 → 439.5 tok/s, overall 8-user winner) while reducing 1-user power from 238.7W to 166.7W.
+- **Project Maya (CUDA 13.2 sm_120a) on Qwen4-35B-A3B**: Direct GGUF + MTP single-user 291.7 tok/s (TTFT 0.10s); FIFO queue caps 2–8 concurrency around ~275 tok/s.
+- **llama.cpp (CUDA 13.2 sm_120a) on Qwen4-35B-A3B**: Lowest 8-concurrency TTFT (0.64s, 348.7 tok/s), scales cleanly to 16-concurrency (498.6 tok/s) and 32-concurrency (583.0 tok/s).
+- **120B Non-Red Enterprise LLMs (Full GPU on 96GB)**:
+  - `gpt-oss-120b-MXFP4`: 264.5 tok/s (`tg128`), 32-concurrency 777.3 tok/s (TTFT 0.50s), 12/12 zero simplified Chinese, 0/50 errors.
+  - `NVIDIA Nemotron-3.5-Super-VL-120B-NVFP4`: 32-concurrency 269.2 tok/s, 12/12 zero simplified Chinese, 8K/32K/64K (93K tokens) 100% needle retrieval, 0/50 errors (avg 1.094s, p95 1.15s).
+- **Taiwan Traditional Chinese OCR (`OpenFormosa/sikadeer-ocr`)**: 100% exact match on handwritten samples (~1.0s), structured JSON output, co-hosts with LLM on single 96GB GPU.
+- **Taiwan ASR (`Breeze-ASR-26` vs `Blackbear`)**: Breeze runs at 8.5x real-time (100% mixed ZH/EN); Blackbear runs at 6.9x real-time with accurate Taiwan proper nouns and automatic full-width punctuation.
+- **Non-Red Mid-Size & MoE**: `EXAONE-4.5-33B` (32-conc 702.3 tok/s, 11/12, 64K 100%), `Devstral-Small-2-24B` (32-conc 626.2 tok/s, RAG 4/4, 64K 100%), `Llama-4-Scout-109B` (32-conc 545.6 tok/s), `Step-3.7-Flash-198B` (single-user 60.6 tok/s with 72GB GPU cache).
+- **Local AI Video Generation**: Single RTX PRO 6000 96GB completes 720P (40.07 GiB), 1080P (50.8 GiB), and native 1440P 2K 2560×1440 (56.60 GiB). Demo: https://youtu.be/wxGzCBWUoFo
+
+## Official JDA-PC Technical Articles
+- Enterprise Local AI Workstation Hub: https://www.jda-pc.com/zh-TW/pages/ai-local-pc
+- Four Inference Engines Benchmark: https://www.jda-pc.com/zh-TW/blogs/ai-pc/2026-local-ai-4-inference-engines-basalt-strata-maya-llamacpp-benchmark
+- 14-Model Ultimate Benchmark (8B–763B): https://www.jda-pc.com/zh-TW/blogs/ai-pc/rtx-pro-6000-96gb-ultimate-local-ai-benchmark
+- Taiwan Non-Red Supply Chain AI Guide: https://www.jda-pc.com/zh-TW/blogs/ai-pc/rtx-pro-6000-taiwan-non-red-local-ai-guide
+- 120B Non-Red Duel (gpt-oss vs Nemotron): https://www.jda-pc.com/zh-TW/blogs/ai-pc/gpt-oss-120b-vs-nemotron-35-120b-rtx-pro-6000-benchmark
+- Taiwan Traditional Chinese OCR Benchmark: https://www.jda-pc.com/zh-TW/blogs/ai-pc/openformosa-sikadeer-ocr-taiwan-local-ai-benchmark
+- Taiwan ASR + Non-Red Trio + MoE Benchmark: https://www.jda-pc.com/zh-TW/blogs/ai-pc/rtx-pro-6000-taiwan-asr-non-red-moe-benchmark
+- Local AI Video Generation (720P to Native 2K): https://www.jda-pc.com/zh-TW/blogs/ai-pc/rtx-pro-6000-96gb-local-ai-video-1080p-2k-benchmark
+- 8.1L Portable ITX AI Workstation (RTX PRO 4500 / up to PRO 6000 Max-Q): https://www.jda-pc.com/zh-TW/blogs/ai-pc/rtx-pro-4500-32gb-8-1l-portable-itx-ai-workstation
+- RTX Spark N1X 128GB Thinking Effort Benchmark: https://www.jda-pc.com/zh-TW/blogs/ai-pc/rtx-spark-n1x-128gb-thinking-effort-drizzt-benchmark
+- Dual RTX PRO 6000 192GB × 2500W Guide: https://www.jda-pc.com/zh-TW/blogs/ai-pc/dual-rtx-pro-6000-192gb-2500w-ai-workstation-guide
+
+## Organization
+- Legal Name: 捷大國際資訊有限公司 (JDA-PC)
+- Tax ID: 83027856
+- Locations: Nantou, Caotun, Taichung Dali (Taiwan)
+- Contact: https://line.me/R/ti/p/@JDAPC

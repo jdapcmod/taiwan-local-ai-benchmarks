@@ -1,0 +1,83 @@
+{
+  "model": "OpenFormosa/sikadeer-ocr (1.2B Barbet + ConvNeXt + CTC)",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+  "load_time_s": 25.63,
+  "gpu_after_load": {
+    "vram_mib": 24741,
+    "power_w": 196.02,
+    "temp_c": 47
+  },
+  "cases": [
+    {
+      "file": "handwriting_line.jpg",
+      "task": "text",
+      "size": "852x84",
+      "elapsed_s": 1.058,
+      "text": "王小明明天下午三點到臺北車站",
+      "gpu": {
+        "vram_mib": 27749,
+        "power_w": 189.28,
+        "temp_c": 47
+      }
+    },
+    {
+      "file": "handwriting_phone.jpg",
+      "task": "text",
+      "size": "704x95",
+      "elapsed_s": 1.006,
+      "text": "電話：0912-345-678",
+      "gpu": {
+        "vram_mib": 27749,
+        "power_w": 186.33,
+        "temp_c": 48
+      }
+    },
+    {
+      "file": "synthetic_form.jpg",
+      "task": "text",
+      "size": "1000x700",
+      "elapsed_s": 7.197,
+      "text": "社區活動報名表\n\n(合成範例,內容皆為虛構)\n\n姓名\n\n王小明\n\n電話\n\n0912-345-678\n\n出生日期\n\n2001/01/01\n\n參加人數\n\n2\n\n想參加的活動\n\n淨灘、植樹\n\n備註\n\n需要素食餐點",
+      "gpu": {
+        "vram_mib": 27787,
+        "power_w": 186.92,
+        "temp_c": 49
+      }
+    },
+    {
+      "file": "synthetic_printed_page.jpg",
+      "task": "text",
+      "size": "900x700",
+      "elapsed_s": 12.795,
+      "text": "開放原始碼的臺灣文字辨識\n這是一頁合成的範例文件，用來展示 SikkaDeer-OCR\n如何把印刷文件轉成 MarkDownn。文中的內容皆為\n虛構，不對應任何真實的人、事或機構。\n一、 使用方式\n把文件拍照或掃描後上傳，選擇「轉成 Markdownn」，\n就能得到保留標題與段落的文字。\n二、 注意事項\n照片請盡量拍正、拍清楚。字很小時，先裁切再讀。\nEnglish text such as OCR, JSON and Markdown is also supported.",
+      "gpu": {
+        "vram_mib": 27803,
+        "power_w": 257.22,
+        "temp_c": 53
+      }
+    },
+    {
+      "file": "synthetic_form.jpg",
+      "task": "kv_json",
+      "elapsed_s": 10.982,
+      "text": "{\"schema_version\":\"twocr_v1\",\"title\":\"社區活動報名表\",\"fields\":[{\"key\":\"姓名\",\"value\":\"王小明\",\"source\":\"unknown\",\"bbox\":[177,213,392,251]},{\"key\":\"電話\",\"value\":\"0912-345-678\",\"source\":\"unknown\",\"bbox\":[165,348,531,384]},{\"key\":\"出生日期\",\"value\":\"2001/01/01\",\"source\":\"unknown\",\"bbox\":[235,472,509,509]},{\"key\":\"參加人數\",\"value\":\"2\",\"source\":\"unknown\",\"bbox\":[235,601,285,637]},{\"key\":\"想參加的活動\",\"value\":\"淨灘、植樹\",\"source\":\"unknown\",\"bbox\":[253,720,480,763]},{\"key\":\"備註\",\"value\":\"需要素食餐點\",\"source\":\"unknown\",\"bbox\":[168,844,513,887]}]}"
+    },
+    {
+      "file": "synthetic_form.jpg",
+      "task": "ask_phone",
+      "elapsed_s": 10.967,
+      "text": "0912-345-678"
+    }
+  ],
+  "throughput": {
+    "handwriting_line_10x_s": 10.494,
+    "handwriting_line_imgs_per_sec": 0.95,
+    "synthetic_form_5x_s": 27.141,
+    "synthetic_form_pages_per_sec": 0.18,
+    "gpu_peak": {
+      "vram_mib": 27803,
+      "power_w": 192.15,
+      "temp_c": 58
+    }
+  }
+}

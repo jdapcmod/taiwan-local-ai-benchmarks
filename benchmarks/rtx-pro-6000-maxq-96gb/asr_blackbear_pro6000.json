@@ -1,0 +1,56 @@
+{
+  "model": "OpenFormosa/blackbear-asr (1.3B Streaming Taiwan Mandarin + Taigi)",
+  "load_time_s": 6.9,
+  "gpu_after_load": {
+    "vram_mib": 5782,
+    "power_w": 59.95,
+    "temp_c": 32
+  },
+  "overall_audio_s": 42.57,
+  "overall_infer_s": 6.131,
+  "overall_realtime_x": 6.9,
+  "cases": [
+    {
+      "name": "tw_mandarin_enterprise",
+      "audio_s": 9.72,
+      "infer_s": 1.421,
+      "realtime_x": 6.8,
+      "acc_pct": 97.67,
+      "ref": "大家好，歡迎來到捷大電腦企業地端人工智慧展示中心，今天我們在南投店實測輝達專業工作站顯示卡。",
+      "hyp": "大家好，歡迎來到捷大電腦企業的端人工智慧展示中心。今天我們在南投店實測輝達專業工作站顯示卡。",
+      "gpu": {
+        "vram_mib": 6358,
+        "power_w": 89.32,
+        "temp_c": 33
+      }
+    },
+    {
+      "name": "tw_mandarin_code_switch",
+      "audio_s": 10.63,
+      "infer_s": 1.545,
+      "realtime_x": 6.9,
+      "acc_pct": 100.0,
+      "ref": "這個禮拜五下午三點半以前，請工程師把 ERP 系統的 API Token 跟資料庫備份確認完成，不要影響正式機上線。",
+      "hyp": "這個禮拜五下午三點半以前，請工程師把ERP系統的API token跟資料庫備份確認完成，不要影響正式機上線。",
+      "gpu": {
+        "vram_mib": 6360,
+        "power_w": 90.91,
+        "temp_c": 34
+      }
+    },
+    {
+      "name": "tw_mandarin_long_meeting",
+      "audio_s": 22.22,
+      "infer_s": 3.165,
+      "realtime_x": 7.0,
+      "acc_pct": 94.9,
+      "ref": "各位同仁早安，本季採購會議重點如下：第一，針對政府與金融客戶的非紅供應鏈需求，優先推薦台灣本土繁體中文模型搭配歐美開源旗艦；第二，單張九十六 GB 顯存工作站可以同時常駐語音辨識、文件掃描與知識庫問答，資料完全不落地。",
+      "hyp": "各位同仁早安，本集採購會議重點如下。第一，針對政府與金融客戶的非紅供應鏈需求，優先推薦臺灣本土繁體中文模型搭配歐美開源旗艦。第二，單張96GB顯存工作站可以同時常駐語音辨識、文件掃描與知識庫問答，資料完全不落地。",
+      "gpu": {
+        "vram_mib": 6362,
+        "power_w": 91.98,
+        "temp_c": 34
+      }
+    }
+  ]
+}

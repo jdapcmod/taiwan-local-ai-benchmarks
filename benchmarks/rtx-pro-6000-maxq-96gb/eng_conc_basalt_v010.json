@@ -1,0 +1,51 @@
+{
+  "label": "Qwen4-35B-NVFP4 (Basalt v0.10.0)",
+  "engine": "basalt-0.10.0-nvfp4",
+  "model": "qwen4",
+  "levels": [
+    {
+      "concurrency": 1,
+      "wall_s": 0.76,
+      "total_tokens": 255,
+      "avg_ttft_s": 0.07,
+      "per_user_tps": 366.16,
+      "aggregate_tps": 333.72,
+      "vram_mib": 21352,
+      "power_w": 115.09,
+      "temp_c": 46
+    },
+    {
+      "concurrency": 2,
+      "wall_s": 1.14,
+      "total_tokens": 511,
+      "avg_ttft_s": 0.35,
+      "per_user_tps": 504.66,
+      "aggregate_tps": 446.29,
+      "vram_mib": 21352,
+      "power_w": 242.88,
+      "temp_c": 48
+    },
+    {
+      "concurrency": 4,
+      "wall_s": 2.27,
+      "total_tokens": 922,
+      "avg_ttft_s": 0.96,
+      "per_user_tps": 496.84,
+      "aggregate_tps": 405.79,
+      "vram_mib": 21352,
+      "power_w": 244.72,
+      "temp_c": 48
+    },
+    {
+      "concurrency": 8,
+      "wall_s": 4.36,
+      "total_tokens": 1844,
+      "avg_ttft_s": 2.07,
+      "per_user_tps": 515.35,
+      "aggregate_tps": 423.42,
+      "vram_mib": 21352,
+      "power_w": 253.34,
+      "temp_c": 50
+    }
+  ]
+}

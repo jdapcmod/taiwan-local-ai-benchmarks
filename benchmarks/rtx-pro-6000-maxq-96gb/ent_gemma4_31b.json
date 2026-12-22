@@ -1,0 +1,84 @@
+{
+  "label": "Gemma-4-31B-it",
+  "model": "gemma4_31b",
+  "timestamp": "2026-12-21 09:08:30",
+  "dim2_quality": {
+    "score": 11,
+    "max_score": 12,
+    "tw_pass": "2/3",
+    "strict_json": "2/2",
+    "agent_steps": "2/2",
+    "rag_faithfulness": "4/4",
+    "simplified_leak_count": 2,
+    "details": {
+      "tw_terms": {
+        "pass": true,
+        "simp": [
+          "单",
+          "标",
+          "款"
+        ]
+      },
+      "tw_gov_memo": {
+        "pass": false,
+        "simp": [
+          "式"
+        ]
+      },
+      "tw_legal_term": {
+        "pass": true,
+        "simp": []
+      },
+      "thinking_toggle": {
+        "off_think_chars": 0,
+        "on_think_chars": 1265,
+        "toggle_cleanly_off": true,
+        "math_ok": true
+      },
+      "strict_json": {
+        "pass": 2,
+        "total": 2
+      },
+      "multi_turn_agent": {
+        "step1_check_stock": true,
+        "step2_create_po_diff7": true
+      },
+      "rag_abstain_1": {
+        "pass": true
+      },
+      "rag_abstain_2": {
+        "pass": true
+      },
+      "rag_contradict_1": {
+        "pass": true
+      },
+      "rag_contradict_2": {
+        "pass": true
+      }
+    }
+  },
+  "dim3_needle": [
+    {
+      "target_k": 8,
+      "prompt_tokens": 8351,
+      "elapsed_s": 4.046,
+      "hit": true,
+      "vram_mib": 22220,
+      "reply_preview": "JDA-NEEDLE-8K-7392"
+    },
+    {
+      "target_k": 32,
+      "prompt_tokens": 33474,
+      "elapsed_s": 17.145,
+      "hit": true,
+      "vram_mib": 22220,
+      "reply_preview": "JDA-NEEDLE-32K-7392"
+    },
+    {
+      "target_k": 64,
+      "hit": false,
+      "error": "HTTP Error 400: Bad Request",
+      "vram_mib": 22220
+    }
+  ]
+}

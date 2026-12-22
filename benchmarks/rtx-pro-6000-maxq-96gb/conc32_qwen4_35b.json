@@ -1,0 +1,29 @@
+{
+  "label": "Qwen4-35B-A3B",
+  "engine": "llama.cpp-cuda13.2-sm120",
+  "model": "qwen4_35b",
+  "levels": [
+    {
+      "concurrency": 16,
+      "wall_s": 5.09,
+      "total_tokens": 2539,
+      "avg_ttft_s": 1.56,
+      "per_user_tps": 45.3,
+      "aggregate_tps": 498.55,
+      "vram_mib": 24526,
+      "power_w": 187.08,
+      "temp_c": 64
+    },
+    {
+      "concurrency": 32,
+      "wall_s": 8.66,
+      "total_tokens": 5050,
+      "avg_ttft_s": 2.59,
+      "per_user_tps": 26.2,
+      "aggregate_tps": 582.95,
+      "vram_mib": 24526,
+      "power_w": 175.99,
+      "temp_c": 64
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "target_k": 8,
+    "prompt_tokens": 7888,
+    "elapsed_s": 2.79,
+    "hit": true,
+    "vram_mib": 52018,
+    "reply": "JDA-NEEDLE-8K-7392"
+  },
+  {
+    "target_k": 32,
+    "prompt_tokens": 31548,
+    "elapsed_s": 9.7,
+    "hit": true,
+    "vram_mib": 52018,
+    "reply": "JDA-NEEDLE-32K-7392"
+  },
+  {
+    "target_k": 64,
+    "prompt_tokens": 63008,
+    "elapsed_s": 19.85,
+    "hit": true,
+    "vram_mib": 52026,
+    "reply": "JDA-NEEDLE-64K-7392"
+  },
+  {
+    "target_k": 96,
+    "prompt_tokens": 94598,
+    "elapsed_s": 31.13,
+    "hit": true,
+    "vram_mib": 52028,
+    "reply": "JDA-NEEDLE-96K-7392"
+  }
+]

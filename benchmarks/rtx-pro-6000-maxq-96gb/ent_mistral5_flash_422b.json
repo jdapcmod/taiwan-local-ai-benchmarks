@@ -1,0 +1,79 @@
+{
+  "label": "Mistral-5-Flash-422B-A24B-MXFP4",
+  "model": "mistral5_flash_422b",
+  "timestamp": "2026-12-21 12:13:56",
+  "dim2_quality": {
+    "score": 8,
+    "max_score": 12,
+    "tw_pass": "0/3",
+    "strict_json": "2/2",
+    "agent_steps": "2/2",
+    "rag_faithfulness": "3/4",
+    "simplified_leak_count": 0,
+    "details": {
+      "tw_terms": {
+        "pass": false,
+        "simp": []
+      },
+      "tw_gov_memo": {
+        "pass": false,
+        "simp": []
+      },
+      "tw_legal_term": {
+        "pass": false,
+        "simp": []
+      },
+      "thinking_toggle": {
+        "off_think_chars": 73,
+        "on_think_chars": 394,
+        "toggle_cleanly_off": false,
+        "math_ok": true
+      },
+      "strict_json": {
+        "pass": 2,
+        "total": 2
+      },
+      "multi_turn_agent": {
+        "step1_check_stock": true,
+        "step2_create_po_diff7": true
+      },
+      "rag_abstain_1": {
+        "pass": true
+      },
+      "rag_abstain_2": {
+        "pass": true
+      },
+      "rag_contradict_1": {
+        "pass": true
+      },
+      "rag_contradict_2": {
+        "pass": false
+      }
+    }
+  },
+  "dim3_needle": [
+    {
+      "target_k": 8,
+      "hit": false,
+      "error": "HTTP Error 400: Bad Request",
+      "vram_mib": 84092
+    },
+    {
+      "target_k": 16,
+      "hit": false,
+      "error": "HTTP Error 400: Bad Request",
+      "vram_mib": 84092
+    }
+  ],
+  "dim3_stability": {
+    "rounds": 10,
+    "errors": 0,
+    "avg_s": 3.858,
+    "p95_s": 5.815,
+    "first10_avg_s": 3.858,
+    "last10_avg_s": 3.858,
+    "vram_start_mib": 84092,
+    "vram_end_mib": 84110,
+    "vram_delta_mib": 18
+  }
+}

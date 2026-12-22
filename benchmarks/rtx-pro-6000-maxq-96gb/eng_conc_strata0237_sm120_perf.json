@@ -1,0 +1,51 @@
+{
+  "label": "Qwen4-35B (STRATA 0.2.37 sm120_perf)",
+  "engine": "strata-0.2.37-sm120_perf",
+  "model": "qwen4",
+  "levels": [
+    {
+      "concurrency": 1,
+      "wall_s": 0.96,
+      "total_tokens": 245,
+      "avg_ttft_s": 0.19,
+      "per_user_tps": 317.99,
+      "aggregate_tps": 254.0,
+      "vram_mib": 28498,
+      "power_w": 166.7,
+      "temp_c": 48
+    },
+    {
+      "concurrency": 2,
+      "wall_s": 1.63,
+      "total_tokens": 474,
+      "avg_ttft_s": 0.25,
+      "per_user_tps": 173.86,
+      "aggregate_tps": 291.63,
+      "vram_mib": 28506,
+      "power_w": 200.52,
+      "temp_c": 48
+    },
+    {
+      "concurrency": 4,
+      "wall_s": 2.3,
+      "total_tokens": 893,
+      "avg_ttft_s": 0.38,
+      "per_user_tps": 122.95,
+      "aggregate_tps": 387.57,
+      "vram_mib": 28518,
+      "power_w": 252.73,
+      "temp_c": 49
+    },
+    {
+      "concurrency": 8,
+      "wall_s": 4.06,
+      "total_tokens": 1786,
+      "avg_ttft_s": 1.24,
+      "per_user_tps": 131.76,
+      "aggregate_tps": 439.45,
+      "vram_mib": 28534,
+      "power_w": 248.74,
+      "temp_c": 51
+    }
+  ]
+}

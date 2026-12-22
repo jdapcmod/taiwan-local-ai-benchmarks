@@ -1,0 +1,51 @@
+{
+  "label": "Gemma-4-26B-A4B-it",
+  "engine": "llama.cpp-cuda13.2-sm120",
+  "model": "gemma4_26b",
+  "levels": [
+    {
+      "concurrency": 1,
+      "wall_s": 0.98,
+      "total_tokens": 160,
+      "avg_ttft_s": 0.17,
+      "per_user_tps": 196.42,
+      "aggregate_tps": 162.66,
+      "vram_mib": 18734,
+      "power_w": 199.85,
+      "temp_c": 40
+    },
+    {
+      "concurrency": 2,
+      "wall_s": 1.1,
+      "total_tokens": 320,
+      "avg_ttft_s": 0.08,
+      "per_user_tps": 156.9,
+      "aggregate_tps": 290.94,
+      "vram_mib": 18734,
+      "power_w": 209.45,
+      "temp_c": 40
+    },
+    {
+      "concurrency": 4,
+      "wall_s": 1.54,
+      "total_tokens": 640,
+      "avg_ttft_s": 0.12,
+      "per_user_tps": 113.6,
+      "aggregate_tps": 415.97,
+      "vram_mib": 18742,
+      "power_w": 222.85,
+      "temp_c": 42
+    },
+    {
+      "concurrency": 8,
+      "wall_s": 2.2,
+      "total_tokens": 1280,
+      "avg_ttft_s": 0.17,
+      "per_user_tps": 79.22,
+      "aggregate_tps": 580.53,
+      "vram_mib": 18742,
+      "power_w": 222.02,
+      "temp_c": 43
+    }
+  ]
+}

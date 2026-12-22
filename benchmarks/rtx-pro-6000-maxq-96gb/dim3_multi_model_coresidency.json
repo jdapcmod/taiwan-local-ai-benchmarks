@@ -1,0 +1,31 @@
+{
+  "vram_idle_mib": 4,
+  "load_qwen4_35b": {
+    "cold_start_s": 5.7,
+    "vram_total_mib": 21928
+  },
+  "load_plus_taide_12b": {
+    "cold_start_s": 3.18,
+    "vram_total_mib": 31449
+  },
+  "load_plus_breeze_8b": {
+    "cold_start_s": 2.51,
+    "vram_total_mib": 37690
+  },
+  "simultaneous_inference": {
+    "qwen4": {
+      "latency_s": 0.658,
+      "ok": false
+    },
+    "taide": {
+      "latency_s": 0.338,
+      "ok": true
+    },
+    "breeze": {
+      "latency_s": 0.237,
+      "ok": true
+    }
+  },
+  "vram_after_unload_mib": 4,
+  "reclaimed_ok": true
+}

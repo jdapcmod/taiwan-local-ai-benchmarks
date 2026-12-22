@@ -1,0 +1,51 @@
+{
+  "label": "Gemma-3-TAIDE-12B-2602",
+  "engine": "llama.cpp-cuda13.2-sm120",
+  "model": "taide_12b",
+  "levels": [
+    {
+      "concurrency": 1,
+      "wall_s": 1.4,
+      "total_tokens": 160,
+      "avg_ttft_s": 0.14,
+      "per_user_tps": 127.01,
+      "aggregate_tps": 114.49,
+      "vram_mib": 11226,
+      "power_w": 290.29,
+      "temp_c": 44
+    },
+    {
+      "concurrency": 2,
+      "wall_s": 1.6,
+      "total_tokens": 320,
+      "avg_ttft_s": 0.16,
+      "per_user_tps": 111.14,
+      "aggregate_tps": 200.33,
+      "vram_mib": 11228,
+      "power_w": 283.63,
+      "temp_c": 45
+    },
+    {
+      "concurrency": 4,
+      "wall_s": 2.05,
+      "total_tokens": 640,
+      "avg_ttft_s": 0.2,
+      "per_user_tps": 86.96,
+      "aggregate_tps": 311.66,
+      "vram_mib": 11228,
+      "power_w": 265.94,
+      "temp_c": 46
+    },
+    {
+      "concurrency": 8,
+      "wall_s": 2.95,
+      "total_tokens": 1280,
+      "avg_ttft_s": 0.4,
+      "per_user_tps": 63.1,
+      "aggregate_tps": 434.51,
+      "vram_mib": 11242,
+      "power_w": 189.81,
+      "temp_c": 45
+    }
+  ]
+}

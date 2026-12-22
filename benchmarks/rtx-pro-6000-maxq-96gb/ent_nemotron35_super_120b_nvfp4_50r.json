@@ -1,0 +1,91 @@
+{
+  "label": "Nemotron-3.5-Super-120B-NVFP4",
+  "model": "nemotron35_super_120b_nvfp4",
+  "timestamp": "2026-12-22 15:09:11",
+  "dim2_quality": {
+    "score": 12,
+    "max_score": 12,
+    "tw_pass": "3/3",
+    "strict_json": "2/2",
+    "agent_steps": "2/2",
+    "rag_faithfulness": "4/4",
+    "simplified_leak_count": 0,
+    "details": {
+      "tw_terms": {
+        "pass": true,
+        "simp": []
+      },
+      "tw_gov_memo": {
+        "pass": true,
+        "simp": []
+      },
+      "tw_legal_term": {
+        "pass": true,
+        "simp": []
+      },
+      "thinking_toggle": {
+        "off_think_chars": 0,
+        "on_think_chars": 365,
+        "toggle_cleanly_off": true,
+        "math_ok": true
+      },
+      "strict_json": {
+        "pass": 2,
+        "total": 2
+      },
+      "multi_turn_agent": {
+        "step1_check_stock": true,
+        "step2_create_po_diff7": true
+      },
+      "rag_abstain_1": {
+        "pass": true
+      },
+      "rag_abstain_2": {
+        "pass": true
+      },
+      "rag_contradict_1": {
+        "pass": true
+      },
+      "rag_contradict_2": {
+        "pass": true
+      }
+    }
+  },
+  "dim3_needle": [
+    {
+      "target_k": 8,
+      "prompt_tokens": 11643,
+      "elapsed_s": 3.45,
+      "hit": true,
+      "vram_mib": 73652,
+      "reply_preview": "JDA-NEEDLE-8K-7392"
+    },
+    {
+      "target_k": 32,
+      "prompt_tokens": 46720,
+      "elapsed_s": 12.403,
+      "hit": true,
+      "vram_mib": 73652,
+      "reply_preview": "JDA-NEEDLE-32K-7392"
+    },
+    {
+      "target_k": 64,
+      "prompt_tokens": 93340,
+      "elapsed_s": 25.663,
+      "hit": true,
+      "vram_mib": 73652,
+      "reply_preview": "JDA-NEEDLE-64K-7392"
+    }
+  ],
+  "dim3_stability": {
+    "rounds": 50,
+    "errors": 0,
+    "avg_s": 1.094,
+    "p95_s": 1.15,
+    "first10_avg_s": 1.116,
+    "last10_avg_s": 1.112,
+    "vram_start_mib": 73652,
+    "vram_end_mib": 73658,
+    "vram_delta_mib": 6
+  }
+}

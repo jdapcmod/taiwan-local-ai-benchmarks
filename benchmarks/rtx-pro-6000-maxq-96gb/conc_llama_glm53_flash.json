@@ -1,0 +1,40 @@
+{
+  "label": "GLM-5.3-Flash-UD-Q4_K_XL",
+  "engine": "llama.cpp-moe-cache",
+  "model": "glm53_flash",
+  "levels": [
+    {
+      "concurrency": 1,
+      "wall_s": 16.68,
+      "total_tokens": 152,
+      "avg_ttft_s": 4.35,
+      "per_user_tps": 12.33,
+      "aggregate_tps": 9.11,
+      "vram_mib": 76322,
+      "power_w": 109.9,
+      "temp_c": 34
+    },
+    {
+      "concurrency": 2,
+      "wall_s": 27.37,
+      "total_tokens": 312,
+      "avg_ttft_s": 3.42,
+      "per_user_tps": 6.53,
+      "aggregate_tps": 11.4,
+      "vram_mib": 76322,
+      "power_w": 98.36,
+      "temp_c": 37
+    },
+    {
+      "concurrency": 4,
+      "wall_s": 55.89,
+      "total_tokens": 628,
+      "avg_ttft_s": 6.72,
+      "per_user_tps": 3.21,
+      "aggregate_tps": 11.24,
+      "vram_mib": 76322,
+      "power_w": 90.92,
+      "temp_c": 39
+    }
+  ]
+}

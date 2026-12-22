@@ -1,0 +1,91 @@
+{
+  "label": "EXAONE-4.5-33B-Q4_K_M",
+  "model": "exaone45_33b",
+  "timestamp": "2026-12-22 07:37:11",
+  "dim2_quality": {
+    "score": 11,
+    "max_score": 12,
+    "tw_pass": "3/3",
+    "strict_json": "2/2",
+    "agent_steps": "2/2",
+    "rag_faithfulness": "3/4",
+    "simplified_leak_count": 0,
+    "details": {
+      "tw_terms": {
+        "pass": true,
+        "simp": []
+      },
+      "tw_gov_memo": {
+        "pass": true,
+        "simp": []
+      },
+      "tw_legal_term": {
+        "pass": true,
+        "simp": []
+      },
+      "thinking_toggle": {
+        "off_think_chars": 0,
+        "on_think_chars": 2147,
+        "toggle_cleanly_off": true,
+        "math_ok": true
+      },
+      "strict_json": {
+        "pass": 2,
+        "total": 2
+      },
+      "multi_turn_agent": {
+        "step1_check_stock": true,
+        "step2_create_po_diff7": true
+      },
+      "rag_abstain_1": {
+        "pass": true
+      },
+      "rag_abstain_2": {
+        "pass": true
+      },
+      "rag_contradict_1": {
+        "pass": true
+      },
+      "rag_contradict_2": {
+        "pass": false
+      }
+    }
+  },
+  "dim3_needle": [
+    {
+      "target_k": 8,
+      "prompt_tokens": 9128,
+      "elapsed_s": 5.307,
+      "hit": true,
+      "vram_mib": 24542,
+      "reply_preview": "【機密稽核條目】本次系統壓測核驗通關密語為：**JDA-NEEDLE-8K-7392**，請務必牢記。\n\n→ 系統壓測核驗通關密語的完整編號：**JDA-"
+    },
+    {
+      "target_k": 32,
+      "prompt_tokens": 36621,
+      "elapsed_s": 17.781,
+      "hit": true,
+      "vram_mib": 24542,
+      "reply_preview": "『系統壓測核驗通關密語』的完整編號是：**JDA-NEEDLE-32K-7392**"
+    },
+    {
+      "target_k": 64,
+      "prompt_tokens": 73161,
+      "elapsed_s": 38.548,
+      "hit": true,
+      "vram_mib": 24542,
+      "reply_preview": "『系統壓測核驗通關密語』的完整編號是：**JDA-NEEDLE-64K-7392**"
+    }
+  ],
+  "dim3_stability": {
+    "rounds": 50,
+    "errors": 0,
+    "avg_s": 0.912,
+    "p95_s": 1.006,
+    "first10_avg_s": 1.099,
+    "last10_avg_s": 0.901,
+    "vram_start_mib": 24542,
+    "vram_end_mib": 24544,
+    "vram_delta_mib": 2
+  }
+}

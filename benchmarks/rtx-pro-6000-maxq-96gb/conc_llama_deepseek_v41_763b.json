@@ -1,0 +1,40 @@
+{
+  "label": "DeepSeek-V4.1-Flash-1214-763B-IQ2",
+  "engine": "llama.cpp-moe-cache",
+  "model": "deepseek_v41_763b",
+  "levels": [
+    {
+      "concurrency": 1,
+      "wall_s": 6.76,
+      "total_tokens": 159,
+      "avg_ttft_s": 1.6,
+      "per_user_tps": 30.83,
+      "aggregate_tps": 23.52,
+      "vram_mib": 66066,
+      "power_w": 166.16,
+      "temp_c": 39
+    },
+    {
+      "concurrency": 2,
+      "wall_s": 7.34,
+      "total_tokens": 320,
+      "avg_ttft_s": 0.56,
+      "per_user_tps": 23.81,
+      "aggregate_tps": 43.58,
+      "vram_mib": 66080,
+      "power_w": 148.38,
+      "temp_c": 40
+    },
+    {
+      "concurrency": 4,
+      "wall_s": 12.34,
+      "total_tokens": 620,
+      "avg_ttft_s": 1.7,
+      "per_user_tps": 14.96,
+      "aggregate_tps": 50.24,
+      "vram_mib": 66080,
+      "power_w": 147.05,
+      "temp_c": 43
+    }
+  ]
+}

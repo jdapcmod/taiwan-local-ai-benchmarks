@@ -1,0 +1,41 @@
+{
+  "model": "MediaTek-Research/Breeze-ASR-26 (2B Taiwan Mandarin + Taigi)",
+  "load_time_s": 1.96,
+  "gpu_after_load": {
+    "vram_mib": 3508,
+    "power_w": 59.12,
+    "temp_c": 31
+  },
+  "overall_audio_s": 42.57,
+  "overall_infer_s": 5.033,
+  "overall_realtime_x": 8.5,
+  "cases": [
+    {
+      "name": "tw_mandarin_enterprise",
+      "audio_s": 9.72,
+      "infer_s": 1.171,
+      "realtime_x": 8.3,
+      "acc_pct": 95.35,
+      "ref": "大家好，歡迎來到捷大電腦企業地端人工智慧展示中心，今天我們在南投店實測輝達專業工作站顯示卡。",
+      "hyp": "大家好 歡迎來到 結大電腦企業的 端人工智慧展示中心 今天我們在南投店實測 輝達專業工作站顯示卡"
+    },
+    {
+      "name": "tw_mandarin_code_switch",
+      "audio_s": 10.63,
+      "infer_s": 1.147,
+      "realtime_x": 9.3,
+      "acc_pct": 100.0,
+      "ref": "這個禮拜五下午三點半以前，請工程師把 ERP 系統的 API Token 跟資料庫備份確認完成，不要影響正式機上線。",
+      "hyp": "這個禮拜五下午三點半以前 請工程師把 ERP系統的API Token 跟資料庫備份確認完成 不要影響正式機上線"
+    },
+    {
+      "name": "tw_mandarin_long_meeting",
+      "audio_s": 22.22,
+      "infer_s": 2.715,
+      "realtime_x": 8.2,
+      "acc_pct": 91.84,
+      "ref": "各位同仁早安，本季採購會議重點如下：第一，針對政府與金融客戶的非紅供應鏈需求，優先推薦台灣本土繁體中文模型搭配歐美開源旗艦；第二，單張九十六 GB 顯存工作站可以同時常駐語音辨識、文件掃描與知識庫問答，資料完全不落地。",
+      "hyp": "各位同仁早安 本集採購會議重點如下 第一 針對政府與金融客戶的 非紅光應鍊需求 優先推薦台灣本土繁體 中文模型搭配歐美開源旗艦 第二 單張96GB顯存工作占 可以同時常駐語音辨識 文件掃描與知識庫問答 資料完全部落地"
+    }
+  ]
+}

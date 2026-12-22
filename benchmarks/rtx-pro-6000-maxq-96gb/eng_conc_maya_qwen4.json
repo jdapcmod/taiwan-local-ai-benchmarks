@@ -1,0 +1,51 @@
+{
+  "label": "Qwen4-35B (Project Maya CUDA 13.2)",
+  "engine": "project-maya-cuda13",
+  "model": "qwen4-35b-maya",
+  "levels": [
+    {
+      "concurrency": 1,
+      "wall_s": 26.3,
+      "total_tokens": 255,
+      "avg_ttft_s": 1.78,
+      "per_user_tps": 10.4,
+      "aggregate_tps": 9.7,
+      "vram_mib": 4,
+      "power_w": 7.54,
+      "temp_c": 32
+    },
+    {
+      "concurrency": 2,
+      "wall_s": 47.33,
+      "total_tokens": 511,
+      "avg_ttft_s": 11.77,
+      "per_user_tps": 11.21,
+      "aggregate_tps": 10.8,
+      "vram_mib": 4,
+      "power_w": 7.18,
+      "temp_c": 32
+    },
+    {
+      "concurrency": 4,
+      "wall_s": 90.86,
+      "total_tokens": 944,
+      "avg_ttft_s": 38.18,
+      "per_user_tps": 11.15,
+      "aggregate_tps": 10.39,
+      "vram_mib": 4,
+      "power_w": 6.94,
+      "temp_c": 32
+    },
+    {
+      "concurrency": 8,
+      "wall_s": 175.88,
+      "total_tokens": 1888,
+      "avg_ttft_s": 78.24,
+      "per_user_tps": 11.45,
+      "aggregate_tps": 10.73,
+      "vram_mib": 4,
+      "power_w": 6.93,
+      "temp_c": 32
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "label": "Nemotron-3.5-Super-120B-NVFP4",
+  "engine": "llama.cpp-cuda13.2-sm120",
+  "model": "nemotron35_super_120b_nvfp4",
+  "levels": [
+    {
+      "concurrency": 16,
+      "wall_s": 10.88,
+      "total_tokens": 2278,
+      "avg_ttft_s": 4.14,
+      "per_user_tps": 21.28,
+      "aggregate_tps": 209.45,
+      "vram_mib": 78390,
+      "power_w": 296.56,
+      "temp_c": 50
+    },
+    {
+      "concurrency": 32,
+      "wall_s": 17.05,
+      "total_tokens": 4588,
+      "avg_ttft_s": 6.73,
+      "per_user_tps": 13.95,
+      "aggregate_tps": 269.15,
+      "vram_mib": 78392,
+      "power_w": 289.55,
+      "temp_c": 53
+    }
+  ]
+}

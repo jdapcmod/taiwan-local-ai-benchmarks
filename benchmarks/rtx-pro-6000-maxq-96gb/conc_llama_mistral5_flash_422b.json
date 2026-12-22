@@ -1,0 +1,40 @@
+{
+  "label": "Mistral-5-Flash-422B-A24B-MXFP4",
+  "engine": "llama.cpp-moe-cache",
+  "model": "mistral5_flash_422b",
+  "levels": [
+    {
+      "concurrency": 1,
+      "wall_s": 13.05,
+      "total_tokens": 151,
+      "avg_ttft_s": 5.06,
+      "per_user_tps": 18.89,
+      "aggregate_tps": 11.57,
+      "vram_mib": 84086,
+      "power_w": 159.83,
+      "temp_c": 39
+    },
+    {
+      "concurrency": 2,
+      "wall_s": 15.47,
+      "total_tokens": 307,
+      "avg_ttft_s": 3.22,
+      "per_user_tps": 12.57,
+      "aggregate_tps": 19.85,
+      "vram_mib": 84086,
+      "power_w": 132.1,
+      "temp_c": 41
+    },
+    {
+      "concurrency": 4,
+      "wall_s": 34.5,
+      "total_tokens": 624,
+      "avg_ttft_s": 11.14,
+      "per_user_tps": 6.69,
+      "aggregate_tps": 18.08,
+      "vram_mib": 84092,
+      "power_w": 117.74,
+      "temp_c": 43
+    }
+  ]
+}

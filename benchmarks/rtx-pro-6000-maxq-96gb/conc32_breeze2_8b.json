@@ -1,0 +1,29 @@
+{
+  "label": "Llama-Breeze2-8B-TW",
+  "engine": "llama.cpp-cuda13.2-sm120",
+  "model": "breeze2_8b",
+  "levels": [
+    {
+      "concurrency": 16,
+      "wall_s": 2.11,
+      "total_tokens": 2473,
+      "avg_ttft_s": 0.21,
+      "per_user_tps": 82.55,
+      "aggregate_tps": 1169.31,
+      "vram_mib": 9720,
+      "power_w": 195.53,
+      "temp_c": 41
+    },
+    {
+      "concurrency": 32,
+      "wall_s": 3.44,
+      "total_tokens": 4992,
+      "avg_ttft_s": 0.25,
+      "per_user_tps": 49.17,
+      "aggregate_tps": 1450.83,
+      "vram_mib": 9720,
+      "power_w": 166.68,
+      "temp_c": 42
+    }
+  ]
+}

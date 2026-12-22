@@ -1,0 +1,29 @@
+{
+  "label": "Mistral-5-Nano-95B-A7B",
+  "engine": "llama.cpp-cuda13.2-sm120",
+  "model": "mistral5_nano",
+  "levels": [
+    {
+      "concurrency": 16,
+      "wall_s": 5.11,
+      "total_tokens": 2511,
+      "avg_ttft_s": 1.04,
+      "per_user_tps": 38.58,
+      "aggregate_tps": 491.05,
+      "vram_mib": 53154,
+      "power_w": 230.53,
+      "temp_c": 60
+    },
+    {
+      "concurrency": 32,
+      "wall_s": 9.46,
+      "total_tokens": 5024,
+      "avg_ttft_s": 2.48,
+      "per_user_tps": 22.6,
+      "aggregate_tps": 530.87,
+      "vram_mib": 53154,
+      "power_w": 211.84,
+      "temp_c": 60
+    }
+  ]
+}

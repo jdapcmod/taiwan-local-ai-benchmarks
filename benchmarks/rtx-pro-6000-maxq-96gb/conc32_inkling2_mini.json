@@ -1,0 +1,29 @@
+{
+  "label": "Inkling-2-Mini-UD-Q4_K_M",
+  "engine": "llama.cpp-cuda13.2-sm120",
+  "model": "inkling2_mini",
+  "levels": [
+    {
+      "concurrency": 16,
+      "wall_s": 6.02,
+      "total_tokens": 2528,
+      "avg_ttft_s": 1.04,
+      "per_user_tps": 31.83,
+      "aggregate_tps": 419.84,
+      "vram_mib": 21834,
+      "power_w": 171.4,
+      "temp_c": 42
+    },
+    {
+      "concurrency": 32,
+      "wall_s": 7.97,
+      "total_tokens": 5056,
+      "avg_ttft_s": 1.27,
+      "per_user_tps": 23.94,
+      "aggregate_tps": 634.0,
+      "vram_mib": 21834,
+      "power_w": 166.07,
+      "temp_c": 42
+    }
+  ]
+}

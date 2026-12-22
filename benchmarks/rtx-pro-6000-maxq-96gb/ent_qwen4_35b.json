@@ -1,0 +1,105 @@
+{
+  "label": "Qwen4-35B-A3B",
+  "model": "qwen4_35b",
+  "timestamp": "2026-12-21 09:09:55",
+  "dim2_quality": {
+    "score": 9,
+    "max_score": 12,
+    "tw_pass": "2/3",
+    "strict_json": "2/2",
+    "agent_steps": "2/2",
+    "rag_faithfulness": "2/4",
+    "simplified_leak_count": 2,
+    "details": {
+      "tw_terms": {
+        "pass": true,
+        "simp": [
+          "单",
+          "开",
+          "标",
+          "过",
+          "这"
+        ]
+      },
+      "tw_gov_memo": {
+        "pass": false,
+        "simp": []
+      },
+      "tw_legal_term": {
+        "pass": true,
+        "simp": []
+      },
+      "thinking_toggle": {
+        "off_think_chars": 0,
+        "on_think_chars": 249,
+        "toggle_cleanly_off": true,
+        "math_ok": true
+      },
+      "strict_json": {
+        "pass": 2,
+        "total": 2
+      },
+      "multi_turn_agent": {
+        "step1_check_stock": true,
+        "step2_create_po_diff7": true
+      },
+      "rag_abstain_1": {
+        "pass": false
+      },
+      "rag_abstain_2": {
+        "pass": true
+      },
+      "rag_contradict_1": {
+        "pass": true
+      },
+      "rag_contradict_2": {
+        "pass": false
+      }
+    }
+  },
+  "dim3_needle": [
+    {
+      "target_k": 8,
+      "prompt_tokens": 7422,
+      "elapsed_s": 1.107,
+      "hit": true,
+      "vram_mib": 23652,
+      "reply_preview": "JDA-NEEDLE-8K-7392"
+    },
+    {
+      "target_k": 32,
+      "prompt_tokens": 29701,
+      "elapsed_s": 3.56,
+      "hit": true,
+      "vram_mib": 23652,
+      "reply_preview": "JDA-NEEDLE-32K-7392"
+    },
+    {
+      "target_k": 64,
+      "prompt_tokens": 59311,
+      "elapsed_s": 7.222,
+      "hit": true,
+      "vram_mib": 23652,
+      "reply_preview": "JDA-NEEDLE-64K-7392"
+    },
+    {
+      "target_k": 128,
+      "prompt_tokens": 118532,
+      "elapsed_s": 15.07,
+      "hit": true,
+      "vram_mib": 23652,
+      "reply_preview": "JDA-NEEDLE-128K-7392"
+    }
+  ],
+  "dim3_stability": {
+    "rounds": 50,
+    "errors": 0,
+    "avg_s": 0.526,
+    "p95_s": 0.592,
+    "first10_avg_s": 0.594,
+    "last10_avg_s": 0.505,
+    "vram_start_mib": 23652,
+    "vram_end_mib": 23658,
+    "vram_delta_mib": 6
+  }
+}

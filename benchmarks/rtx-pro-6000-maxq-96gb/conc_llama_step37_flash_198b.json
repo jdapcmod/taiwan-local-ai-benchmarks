@@ -1,0 +1,40 @@
+{
+  "label": "Step-3.7-Flash-198B-UD-Q4_K_XL",
+  "engine": "llama.cpp-moe-cache",
+  "model": "step37_flash_198b",
+  "levels": [
+    {
+      "concurrency": 1,
+      "wall_s": 3.54,
+      "total_tokens": 160,
+      "avg_ttft_s": 0.9,
+      "per_user_tps": 60.6,
+      "aggregate_tps": 45.16,
+      "vram_mib": 82122,
+      "power_w": 213.31,
+      "temp_c": 40
+    },
+    {
+      "concurrency": 2,
+      "wall_s": 3.89,
+      "total_tokens": 320,
+      "avg_ttft_s": 0.68,
+      "per_user_tps": 50.0,
+      "aggregate_tps": 82.33,
+      "vram_mib": 82122,
+      "power_w": 201.01,
+      "temp_c": 41
+    },
+    {
+      "concurrency": 4,
+      "wall_s": 5.38,
+      "total_tokens": 641,
+      "avg_ttft_s": 1.32,
+      "per_user_tps": 39.66,
+      "aggregate_tps": 119.12,
+      "vram_mib": 82132,
+      "power_w": 220.0,
+      "temp_c": 45
+    }
+  ]
+}
