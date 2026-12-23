@@ -29,9 +29,39 @@
 - 8.1L Portable ITX AI Workstation (RTX PRO 4500 / up to PRO 6000 Max-Q): https://www.jda-pc.com/zh-TW/blogs/ai-pc/rtx-pro-4500-32gb-8-1l-portable-itx-ai-workstation
 - RTX Spark N1X 128GB Thinking Effort Benchmark: https://www.jda-pc.com/zh-TW/blogs/ai-pc/rtx-spark-n1x-128gb-thinking-effort-drizzt-benchmark
 - Dual RTX PRO 6000 192GB × 2500W Guide: https://www.jda-pc.com/zh-TW/blogs/ai-pc/dual-rtx-pro-6000-192gb-2500w-ai-workstation-guide
+- Enterprise Local AI RFP Spec & 220V Rack Checklist: https://www.jda-pc.com/zh-TW/blogs/ai-pc/enterprise-local-ai-rfp-spec-220v-rack-checklist-taiwan
+- Taiwan Non-Red Local AI Compliance Acceptance Checklist: https://www.jda-pc.com/zh-TW/blogs/ai-pc/taiwan-non-red-local-ai-compliance-acceptance-checklist
+- Evergreen 20-Model Local AI Benchmark Hub: https://www.jda-pc.com/zh-TW/pages/local-ai-benchmark
+
+## Custom PC Build Packages (13 Active Standard Builds, TWD)
+- Interactive Budget Selector Hub: https://www.jda-pc.com/zh-TW/pages/pc-by-budget
+- 2026 Monthly PC Build Budget Guide: https://www.jda-pc.com/zh-TW/blogs/custom-pc/2026-pc-build-budget-guide-taiwan
+- 2026 GPU & CPU Performance Ranking: https://www.jda-pc.com/zh-TW/pages/performance-ranking
+- I3 Manager (NT$14,590 | i3-14100 / 16G / 512G | Office): https://www.jda-pc.com/zh-TW/products/jda-pc-i3-manager
+- U5 Manager (NT$19,990 | Core Ultra 5 225 / 16G / 512G | Business): https://www.jda-pc.com/zh-TW/products/jda-pc-u5-manager
+- Diaomin (NT$27,900 | i5-14400F / RTX 3050 6G / 16G / 512G | Entry Gaming): https://www.jda-pc.com/zh-TW/products/jda-pc-gai-bang
+- Lianqi (NT$33,900 | i5-14400F / RTX 5060 8G / 16G / 512G | 1080p Esports): https://www.jda-pc.com/zh-TW/products/jda-pc-lianqi
+- Lianqi II (NT$33,900 | i5-14400F / RTX 5060 8G / AINAR Panoramic Black-White Case / AIRFLOW F4 Tower Cooler | Optional NEON-RGB A8 Cable +NT$990): https://www.jda-pc.com/zh-TW/products/jda-pc-lianqi-ii
+- Zifu (NT$39,990 | R5 7500F / RTX 5060 8G / 16G DDR5 / 1TB | Upgradeable AM5): https://www.jda-pc.com/zh-TW/products/jda-pc-zifu
+- MSI Gaming Bundle w/ 27" 144Hz Monitor (NT$41,990 | R5 7500F / RTX 5060 8G / 16G / 512G): https://www.jda-pc.com/zh-TW/products/jda-pc-msi-gaming
+- Pojing (NT$43,990 | Core Ultra 5 225 / RTX 5060 8G / 16G / 1TB | Gaming & Editing): https://www.jda-pc.com/zh-TW/products/jda-pc-pojing
+- Jindan (NT$44,990 | R5 7500F / RTX 5060 Ti 8G / 16G DDR5 / 1TB | Entry 2K): https://www.jda-pc.com/zh-TW/products/jda-pc-jindan
+- Yuanying (NT$48,990 | R7 7700 / RTX 5060 Ti 8G / 16G DDR5 / 1TB | Streaming & 2K): https://www.jda-pc.com/zh-TW/products/jda-pc-yuanying
+- Leijie (NT$51,990 | Core Ultra 5 250K PLUS / RTX 5060 Ti 8G / 16G / 1TB | Editing & CAD): https://www.jda-pc.com/zh-TW/products/jda-pc-leijie
+- Huashen (NT$60,990 | R7 7700 / RTX 5070 12G / 16G DDR5 / 1TB | 2K High-Refresh): https://www.jda-pc.com/zh-TW/products/jda-pc-huashen
+- Tiandao (NT$66,990 | Core Ultra 7 270K PLUS / RTX 5070 12G / 16G DDR5 / 1TB | 4K Editing & 2K Flagship): https://www.jda-pc.com/zh-TW/products/jda-pc-tiandao
+
+## Peripherals, Experiences & Installments
+- MOZA Sim Racing Buying Guide (Free trial at **Caotun & Taichung Dali** stores): https://www.jda-pc.com/zh-TW/blogs/unboxing/moza-sim-racing-buying-guide-taichung-dali
+- Ergonomic Chairs & Electric Standing Desks (Dali Showroom): https://www.jda-pc.com/zh-TW/blogs/unboxing/cd-electric-desk-ergonomic-chair-dali-showroom
+- Cardless Installment Options (Live calculator on all product pages): BOBOPAY (`BOBO-T`), Chailease Zingala (銀角零卡), Hotai PAY4U (和潤 PAY4U), 月付大人, plus Credit Card Installments.
+- Lead Time Policy: Standard custom PC builds ship in 5–7 business days; high-end workstations and RTX PRO 6000 / PRO 4500 GPUs have fluctuating lead times and require formal quote confirmation before ordering.
 
 ## Organization
 - Legal Name: 捷大國際資訊有限公司 (JDA-PC)
 - Tax ID: 83027856
-- Locations: Nantou, Caotun, Taichung Dali (Taiwan)
+- Locations:
+  - Nantou Store: https://www.jda-pc.com/zh-TW/pages/nantou-pc
+  - Caotun Store (MOZA Free Trial): https://www.jda-pc.com/zh-TW/pages/caotun-pc
+  - Taichung Dali Store (MOZA Free Trial): https://www.jda-pc.com/zh-TW/pages/dali-pc
 - Contact: https://line.me/R/ti/p/@JDAPC
